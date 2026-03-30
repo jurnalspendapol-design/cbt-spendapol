@@ -1,0 +1,7 @@
+{
+  "name": "CBT SPENDAPOL",
+  "description": "Aplikasi Ujian Tes berbasis komputer SMPN 2 Gempol anti-curang dan manajemen bertingkat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
